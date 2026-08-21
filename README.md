@@ -27,8 +27,9 @@
 <td width="50%">
 
 <img
+height="220"
 width="100%"
-src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_icons=true&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true"
+src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_icons=true&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true&card_height=220"
 />
 
 </td>
@@ -37,8 +38,9 @@ src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_ic
 <td width="50%">
 
 <img
+height="220"
 width="100%"
-src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Yuki&layout=compact&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true"
+src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Yuki&layout=compact&langs_count=5&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true&card_height=220"
 />
 
 </td>
