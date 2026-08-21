@@ -11,6 +11,10 @@
 </div>
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chris-Yuki&bg_color=1a162b&color=e056fd&line=48dbfb&point=ffd32a&area=true&hide_border=true" width="100%" alt="Chris-Yuki's Activity Graph" />
+</div>
+
+<div align="center">
 
   <!-- 1. 状态：深紫 + 荧光紫 (VS Code 图标) -->
   <img src="https://img.shields.io/badge/状态-上班中...-e056fd?style=flat-square&logo=visualstudiocode&logoColor=white&labelColor=2b1055" />
