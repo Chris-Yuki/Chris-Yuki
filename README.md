@@ -21,17 +21,30 @@
 ## 🍫 GitHub Statistics
 
 
-<div align="center">
+<table>
+<tr>
 
-<img width="48%"
+<td width="50%">
+
+<img
+width="100%"
 src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_icons=true&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true"
 />
 
-<img width="48%"
+</td>
+
+
+<td width="50%">
+
+<img
+width="100%"
 src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Yuki&layout=compact&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true"
 />
 
-</div>
+</td>
+
+</tr>
+</table>
 
 
 <br/>
@@ -69,7 +82,8 @@ Hi，我是 **Chris-Yuki** 👋
 
 <div align="center">
 
-<img width="100%"
+<img
+width="100%"
 src="https://streak-stats.demolab.com/?user=Chris-Yuki&background=90,f368e0,00d2d3&ring=ffd32a&fire=ffd32a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&locale=zh_Hans&hide_border=true"
 />
 
