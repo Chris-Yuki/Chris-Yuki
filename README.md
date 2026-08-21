@@ -4,10 +4,12 @@
 
 <br/>
 
-<h3>🍫 Coding with Chocolate & Dreams</h3>
+<p>
+🍫 DevOps Engineer · Linux · Cloud Native · Automation
+</p>
 
 <p>
-一个喜欢折腾 Linux、自动化运维和云原生技术的 DevOps Engineer
+一个喜欢折腾技术、优化流程，并用代码解决重复工作的开发者
 </p>
 
 </div>
@@ -21,11 +23,13 @@
 
 <div align="center">
 
-<img height="170em"
-src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_icons=true&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true" />
+<img width="48%"
+src="https://github-readme-stats-fast.vercel.app/api?username=Chris-Yuki&show_icons=true&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true"
+/>
 
-<img height="170em"
-src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Yuki&layout=compact&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true" />
+<img width="48%"
+src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Yuki&layout=compact&locale=cn&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true"
+/>
 
 </div>
 
@@ -38,7 +42,9 @@ src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chris-Y
 
 <td width="50%" valign="top">
 
+
 ## 🌸 About Me
+
 
 Hi，我是 **Chris-Yuki** 👋
 
@@ -56,6 +62,7 @@ Hi，我是 **Chris-Yuki** 👋
 
 
 <td width="50%" valign="top">
+
 
 ## 🔥 Contribution Streak
 
@@ -85,9 +92,22 @@ src="https://streak-stats.demolab.com/?user=Chris-Yuki&background=90,f368e0,00d2
 
 <img
 src="https://github-readme-activity-graph.vercel.app/graph?username=Chris-Yuki&bg_color=1a162b&color=e056fd&line=48dbfb&point=ffd32a&area=true&hide_border=true"
-width="95%"
+width="90%"
 alt="Chris-Yuki Activity Graph"
 />
+
+</div>
+
+
+<br/>
+
+
+## 🛠️ Tech Stack
+
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,docker,jenkins,ansible,git,github,nginx,java,python,go,mysql,redis&theme=dark" />
 
 </div>
 
@@ -100,6 +120,11 @@ alt="Chris-Yuki Activity Graph"
 
 <div align="center">
 
+<p>
+🌱 Currently learning Cloud Native & DevOps automation
+</p>
+
+
 <img src="https://img.shields.io/badge/状态-上班中...-e056fd?style=flat-square&logo=visualstudiocode&logoColor=white&labelColor=2b1055" />
 
 <img src="https://img.shields.io/badge/坐标-乌鲁木齐-48dbfb?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0c2461" />
@@ -111,25 +136,6 @@ alt="Chris-Yuki Activity Graph"
 <img src="https://img.shields.io/github/followers/Chris-Yuki?label=Followers&style=flat-square&logo=github-sponsors&logoColor=white&labelColor=3a0ca3&color=ff007f" />
 
 <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2FChris-Yuki%2FChris-Yuki.json&label=PROFILE%20VIEWS&style=flat-square&logo=chartdotjs&logoColor=white&labelColor=003840&color=00d2d3" />
-
-</div>
-
-
-<br/>
-
-
-## 🚀 Featured Projects
-
-
-<div align="center">
-
-<a href="https://github.com/Chris-Yuki">
-
-<img
-src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Chris-Yuki&repo=Chris-Yuki.github.io&bg_color=45,f368e0,00d2d3&title_color=ffffff&text_color=ffffff&hide_border=true"
-/>
-
-</a>
 
 </div>
 
