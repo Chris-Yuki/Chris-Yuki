@@ -19,7 +19,7 @@
 <hr>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Location-Urumqi-48dbfb?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0c2461" />
+  <img src="https://img.shields.io/badge/Location-wulumuqi-48dbfb?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0c2461" />
   <img src="https://img.shields.io/badge/Role-DevOps-2e5bff?style=flat-square&logo=github&logoColor=white&labelColor=1e1b4b" />
   <img src="https://img.shields.io/badge/Hobbies-Anime%20%7C%20Games-ffd32a?style=flat-square&logo=nintendoswitch&logoColor=black&labelColor=3d3000&color=ffd32a" />
 </p>
